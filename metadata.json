@@ -1,0 +1,6 @@
+{
+  "name": "ScreenFrame",
+  "description": "Transform ordinary screenshots into studio-grade device mockups, promotional graphics, and 4K visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

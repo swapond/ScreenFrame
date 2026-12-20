@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ScreenFrame</string>
+    <string name="tagline">Ordinary screenshots. Extraordinary presentations.</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Open Studio</string>
+    <string name="new_project">New Project</string>
+    <string name="import_screenshots">Import Screenshots</string>
+    <string name="browse_templates">Templates</string>
+    <string name="recent_projects">Recent Projects</string>
+    <string name="empty_projects_title">Your studio canvas awaits</string>
+    <string name="empty_projects_subtitle">Import a screenshot or start from an App Store &amp; Play Store template to craft your first mockup.</string>
+    <string name="export">Export</string>
+    <string name="settings">Settings</string>
+    <string name="layers">Layers</string>
+    <string name="redact">Redact</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="save_to_gallery">Save to Gallery</string>
+    <string name="share_export">Share Visual</string>
+    <string name="back">Back</string>
+    <string name="delete">Delete</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="rename">Rename</string>
+</resources>
